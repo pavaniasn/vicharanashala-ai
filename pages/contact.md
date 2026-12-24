@@ -81,7 +81,7 @@ permalink: /contact/
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 2.5rem;
   align-items: stretch;
 }
@@ -118,7 +118,7 @@ a.contact-card:hover {
   font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em;
   text-transform: uppercase; color: #767676;
 }
-.contact-card-value { font-size: 0.95rem; color: #1a1a1a; line-height: 1.55; }
+.contact-card-value { font-size: 0.95rem; color: #1a1a1a; line-height: 1.55; overflow-wrap: anywhere; }
 .contact-card-go { color: #b0b0aa; font-size: 1rem; flex-shrink: 0; }
 a.contact-card:hover .contact-card-go { color: #1a1a1a; }
 .contact-card-static { cursor: default; }
@@ -132,7 +132,7 @@ a.contact-card:hover .contact-card-go { color: #1a1a1a; }
 .contact-map iframe { display: block; width: 100%; height: 100%; }
 
 @media (max-width: 640px) {
-  .contact-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: minmax(0, 1fr); }
   .contact-map { min-height: 280px; }
   .contact-h { font-size: 1.6rem; }
 }

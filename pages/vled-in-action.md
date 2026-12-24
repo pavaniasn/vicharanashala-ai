@@ -21,14 +21,22 @@ permalink: /vled-in-action/
   {% for moment in site.data.moments %}
   <div class="moment-card" data-type="{{ moment.type }}">
     <div class="moment-img-wrap">
-      {% if moment.gallery %}
-        <div class="moment-carousel" id="carousel-{{ forloop.index }}">
+      {% if moment.gallery or moment.video %}
+        <div class="moment-carousel{% if moment.video %} has-video{% endif %}" id="carousel-{{ forloop.index }}">
+          {% if moment.video %}
+          <div class="moment-slide moment-video-slide active">
+            <iframe src="https://drive.google.com/file/d/{{ moment.video }}/preview" title="{{ moment.video_title | default: moment.caption | escape }}" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          </div>
+          {% endif %}
           {% for img in moment.gallery %}
-          <img src="{{ site.baseurl }}/assets/images/moments/{{ img }}" alt="{{ moment.caption }}" class="moment-img moment-slide{% if forloop.first %} active{% endif %}" loading="lazy">
+          <img src="{{ site.baseurl }}/assets/images/moments/{{ img }}" alt="{{ moment.caption }}" class="moment-img moment-slide{% if forloop.first %}{% unless moment.video %} active{% endunless %}{% endif %}" loading="lazy">
           {% endfor %}
           <div class="carousel-dots">
+            {% if moment.video %}
+            <button class="carousel-dot active" aria-label="Video"></button>
+            {% endif %}
             {% for img in moment.gallery %}
-            <button class="carousel-dot{% if forloop.first %} active{% endif %}" data-index="{{ forloop.index0 }}" aria-label="Photo {{ forloop.index }}"></button>
+            <button class="carousel-dot{% if forloop.first %}{% unless moment.video %} active{% endunless %}{% endif %}" aria-label="Photo {{ forloop.index }}"></button>
             {% endfor %}
           </div>
         </div>
@@ -65,10 +73,15 @@ permalink: /vled-in-action/
   document.querySelectorAll('.moment-carousel').forEach(carousel => {
     const slides = carousel.querySelectorAll('.moment-slide');
     const dots = carousel.querySelectorAll('.carousel-dot');
+    // A card that starts with a video does not advance on its own (it would leave a playing video);
+    // visitors move with the dots, and leaving the video slide stops it.
+    const hasVideo = carousel.classList.contains('has-video');
     let current = 0;
     let timer;
 
     function goTo(index) {
+      const leaving = slides[current].querySelector('iframe');
+      if (leaving && index !== current) leaving.src = leaving.src;
       slides[current].classList.remove('active');
       dots[current].classList.remove('active');
       current = (index + slides.length) % slides.length;
@@ -84,10 +97,10 @@ permalink: /vled-in-action/
       dot.addEventListener('click', () => {
         clearInterval(timer);
         goTo(i);
-        startAuto();
+        if (!hasVideo) startAuto();
       });
     });
 
-    startAuto();
+    if (!hasVideo) startAuto();
   });
 </script>

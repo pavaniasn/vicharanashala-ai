@@ -127,7 +127,7 @@ permalink: /events/
       + '<div class="cal-ev-title">' + esc(e.title) + '</div>'
       + (e.speaker ? '<div class="cal-ev-sp">' + esc(e.speaker) + '</div>' : '')
       + '<div class="cal-ev-meta">' + metaHTML(e, false) + '</div>'
-      + btn(e) + '</div>';
+      + (e._end >= today ? btn(e) : '') + '</div>';  // past events: their registration links have expired
   }
   function upCard(e) {
     var img = e.image ? esc((window.VLED_BASEURL || '') + e.image) : '';
