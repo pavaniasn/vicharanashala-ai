@@ -26,6 +26,7 @@ $table-text-align: left !default;
 $content-width: 860px !default;
 $on-palm:       600px !default;
 $on-laptop:     860px !default;
+$nav-collapse:  900px !default;  // below this the header menu folds into the phone menu (the full menu needs ~840px)
 
 @mixin media-query($device) {
   @media screen and (max-width: $device) {
@@ -140,7 +141,7 @@ $on-laptop:     860px !default;
   &, &:visited { color: $text-color; }
 }
 
-@media (min-width: 601px) {
+@media (min-width: $nav-collapse + 1) {
   .site-nav {
     float: none;
     line-height: 1;
@@ -2100,6 +2101,10 @@ table {
 .moment-slide.active {
   display: block;
 }
+// A card can start its slideshow with a video (moments.yml `video:` = Google Drive file ID).
+.moment-video-slide { background: #000; }
+.moment-video-slide iframe { width: 100%; height: 100%; border: 0; display: block; }
+.moment-carousel.has-video .carousel-dots { top: 0.6rem; bottom: auto; }  // keep the video's controls free
 .carousel-dots {
   position: absolute;
   bottom: 0.6rem;
@@ -3469,6 +3474,24 @@ $fln-accent:    #e48f38;   // brand orange (single accent)
   border-left: 3px solid #42a6ac;
   padding: 0.2rem 0 0.2rem 1rem;
   margin: 1.6rem 0;
+}
+
+// Launch highlight (GuruSetu): one compact block with the launch news and its two videos side by side.
+.idt-launch {
+  background: #fff; border: 1px solid #e2e2de; border-top: 3px solid #e48f38; border-radius: 8px;
+  padding: 1.3rem 1.4rem 1.1rem; margin: 1.8rem 0 2.2rem;
+}
+.idt-launch-label {
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  color: #b8691f; margin: 0 0 0.6rem 0;
+}
+.idt-launch-label i { margin-right: 0.25rem; }
+.idt-launch-text { font-size: 0.95rem; line-height: 1.7; color: #333; margin: 0 0 1.1rem 0; }
+.idt-launch-caption { font-size: 0.82rem; font-weight: 600; color: #1a1a1a; margin: 0.45rem 0 0 0; }
+.idt-launch-photos { font-size: 0.85rem; color: #555; margin: 1rem 0 0 0; }
+.idt-launch-photos i { color: #42a6ac; margin-right: 0.25rem; }
+@media (max-width: 600px) {
+  .idt-launch { padding: 1.1rem 1rem 1rem; }
 }
 
 .idt-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.4rem 0; }

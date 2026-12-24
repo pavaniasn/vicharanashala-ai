@@ -74,6 +74,9 @@
   detail: "GuruSetu launched at the Ministry of Education's 3rd National Wellbeing Conclave at IIT Ropar"
   type: conference
   date: "December 2026"
+  # Optional video, shown as the first slide before the photos: Google Drive file ID ("Anyone with the link")
+  video: "1xGUbTLFRhhSS8FhpRhR9Mw7mChKPDOq_"
+  video_title: "GuruSetu launch reel: the launch in 90 seconds"
   gallery:
     - gurusetu-launch-stage.jpeg
     - gurusetu-launch-1.jpeg

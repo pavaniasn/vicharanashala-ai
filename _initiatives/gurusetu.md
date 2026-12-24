@@ -13,19 +13,13 @@ permalink: /initiatives/gurusetu/
 
 <p class="idt-lead">GuruSetu is a flagship initiative of the Ministry of Education, Government of India (MoE / UGC-MMTTP), with three Indian Institutes of Technology serving as nodal centres — IIT Ropar, IIT Madras, and IIT Gandhinagar. Vicharanashala is a key partner in this project, a cornerstone for faculty development under the Malaviya Mission Teacher Training Programme.</p>
 
-## Launched on 6 December 2026
-
-GuruSetu was launched at IIT Ropar on 6 December 2026, during the 3rd National Wellbeing Conclave. It is now open to faculty members across India: free, online and self-paced, at [gurusetu.com](https://gurusetu.com).
-
-### The launch film
-
-{% include drive-video.html id="1j1mvcfGOp53eywP6nlFKtP1ZFPgWoQFd" title="GuruSetu launch film" %}
-
-### The launch in 90 seconds
-
-{% include drive-video.html id="1xGUbTLFRhhSS8FhpRhR9Mw7mChKPDOq_" title="GuruSetu launch reel: moments from the launch at IIT Ropar" %}
-
-<p class="idt-note"><i class="ph ph-images"></i> See photos from the launch on <a href="{{ site.baseurl }}/vled-in-action/">VLED in Action</a>.</p>
+<div class="idt-launch">
+  <p class="idt-launch-label"><i class="ph ph-rocket-launch"></i> Launched · 6 December 2026</p>
+  <p class="idt-launch-text">GuruSetu was launched at IIT Ropar on 6 December 2026, during the 3rd National Wellbeing Conclave. It is now open to faculty members across India: free, online and self-paced, at <a href="https://gurusetu.com" target="_blank" rel="noopener">gurusetu.com</a>.</p>
+  {% include drive-video.html id="1j1mvcfGOp53eywP6nlFKtP1ZFPgWoQFd" title="GuruSetu launch film" %}
+  <p class="idt-launch-caption">The launch film</p>
+  <p class="idt-launch-photos"><i class="ph ph-images"></i> See photos and a 90-second reel from the launch on <a href="{{ site.baseurl }}/vled-in-action/">VLED in Action</a>.</p>
+</div>
 
 ## About the mission
 
