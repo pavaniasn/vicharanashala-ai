@@ -1,0 +1,11 @@
+{% comment %} Plays a Google Drive video in the page. Needs id (the file ID) and title. The file must be shared as "Anyone with the link". {% endcomment %}
+<div class="embed-container">
+  <iframe
+    src="https://drive.google.com/file/d/{{ include.id }}/preview"
+    title="{{ include.title | escape }}"
+    frameborder="0"
+    loading="lazy"
+    allow="autoplay; fullscreen"
+    allowfullscreen
+  ></iframe>
+</div>

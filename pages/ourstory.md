@@ -215,14 +215,14 @@ fetch('{{ site.baseurl }}/assets/data/india.geojson')
       <div class="tl-icon">🌉</div>
       <div class="tl-date">December 2026</div>
       <div class="tl-title">GuruSetu Goes Live for the Nation</div>
-      <div class="tl-desc">After the pilot, the official <strong>GuruSetu</strong> launched: faculty development under the Ministry of Education's Malaviya Mission, self-paced, personalised and open to educators everywhere. Explore it at <a href="https://gurusetu.com" target="_blank" rel="noopener">gurusetu.com</a>.</div>
+      <div class="tl-desc">After the pilot, the official <strong>GuruSetu</strong> launched: faculty development under the Ministry of Education's Malaviya Mission, self-paced, personalised and open to educators everywhere. <a href="{{ site.baseurl }}/initiatives/gurusetu/">Watch the launch film</a>, or explore it at <a href="https://gurusetu.com" target="_blank" rel="noopener">gurusetu.com</a>.</div>
     </div>
 
     <div class="tl-item tl-next">
       <div class="tl-icon tl-next-icon"><span class="tl-pulse-ring"></span>→</div>
       <div class="tl-date">Coming Up</div>
       <div class="tl-title">What's Next?</div>
-      <div class="tl-desc"><strong>Teacharcha</strong>, a community space for teachers, is taking shape. The story is still being written.</div>
+      <div class="tl-desc"><a href="https://vicharanashala.github.io/teacharcha/" target="_blank" rel="noopener"><strong>Teacharcha</strong></a>, a community space for teachers, is open and growing. The story is still being written.</div>
     </div>
 
   </div>

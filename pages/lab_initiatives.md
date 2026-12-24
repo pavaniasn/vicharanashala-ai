@@ -21,6 +21,15 @@ Vicharanashala works at the intersection of pedagogy, technology, and reflective
     </div>
   </a>
 
+  <a href="https://vicharanashala.github.io/teacharcha/" target="_blank" rel="noopener" class="initiative-card">
+    <div class="initiative-card-icon"><i class="ph ph-chats-circle"></i></div>
+    <div class="initiative-card-body">
+      <div class="initiative-card-title">Teacharcha</div>
+      <p class="initiative-card-desc">A space for teachers to think through real classroom moments, find readings that help, share what they did, and look up faculty trainings from across India in a list that updates every day.</p>
+      <span class="initiative-card-link">Visit Teacharcha →</span>
+    </div>
+  </a>
+
   <a href="{{ site.baseurl }}/initiatives/summership/" class="initiative-card">
     <div class="initiative-card-icon"><i class="ph ph-sun"></i></div>
     <div class="initiative-card-body">
