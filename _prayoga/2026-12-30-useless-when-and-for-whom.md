@@ -2,7 +2,7 @@
 layout: prayoga-article
 title: "Useless When, and for Whom?"
 slug: useless-when-and-for-whom
-subtitle: "A question about leaderboards, and the spirit of research"
+subtitle: "A question about 10th marks, and the spirit of research"
 number: 4
 author: Pavani Ayinampudi
 date: 2026-12-30
@@ -10,15 +10,15 @@ date: 2026-12-30
 
 If somebody changed your 10th standard marks today, would you care?
 
-This came up in one of our meetings, but the question was not really about 10th marks. One of our PhD scholars is building a tool for live classes. It asks questions as you listen, and shows a leaderboard. So should the scholar focus only on building the tool, making it better and improving the user experience? Or stop and ask something more fundamental? Should we show a leaderboard at all? When should people see it? What does it do to their motivation and performance, and does it play out differently in different places?
+This came up in one of our meetings, but the question was not really about 10th marks. We were just testing one of the products in our lab, and a thread there led to this discussion. If you are doing a PhD around a product, should you focus only on building it, making it better and improving the user experience? Or stop and ask something more fundamental? What do marks mean to people? When should they see them? What does it do to their motivation and performance, and does it play out differently in different places?
 
-That has its own thread of research. Is it a distraction for this scholar, or is it essential to the PhD? All of us were asked to sit in the advisor's chair and answer.
+That has its own thread of research. Is it a distraction for a PhD scholar, or is it essential? All of us were asked to sit in the advisor's chair and answer.
 
 Some answered, go only if there is a point. I see a point in that point.
 
-But if you ask me, it is essential. The whole tool stands on the idea that answering questions and seeing your score keeps you engaged, and this question challenges that idea. Will it lead to an answer? I don't know. That is exactly when research starts. You have a question and you pursue it.
+But if you ask me, it is essential. Every product stands on some idea about how people behave, and a question like this challenges that idea. Will it lead to an answer? I don't know. That is exactly when research starts. You have a question and you pursue it.
 
-Again, my opinion comes from where I am sitting. I am on a different track, with no pressure to finish a PhD or to publish. If I was the student, or the advisor, maybe I would act differently. I don't know. And that is an important research question too. How do people take decisions from where they sit? The meaning of a leaderboard also changes with the context, and with where you are sitting when you look at it.
+Again, my opinion comes from where I am sitting. I am on a different track, with no pressure to finish a PhD or to publish. If I was the student, or the advisor, maybe I would act differently. I don't know. And that is an important research question too. How do people take decisions from where they sit? The meaning of marks also changes with the context, and with where you are sitting when you look at them.
 
 Then one of my colleagues brought up "[The Usefulness of Useless Knowledge](https://www.ias.edu/sites/default/files/library/UsefulnessHarpers.pdf)", an essay Abraham Flexner wrote in 1939. I love the essay, but I am still stuck on the title, and I have my questions. If you are calling it knowledge, how can it be useless? Maybe a more refined question is: useless when, and for whom?
 
