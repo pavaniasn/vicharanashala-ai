@@ -3,6 +3,7 @@ layout: prayoga-article
 title: "Useless When, and for Whom?"
 slug: useless-when-and-for-whom
 subtitle: "On curiosity, research, and the knowledge we call useless"
+description: "On curiosity, research, and the knowledge we call useless"
 number: 4
 author: Pavani Ayinampudi
 date: 2026-12-30
