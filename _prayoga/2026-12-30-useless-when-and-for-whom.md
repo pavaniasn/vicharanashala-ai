@@ -2,7 +2,7 @@
 layout: prayoga-article
 title: "Useless When, and for Whom?"
 slug: useless-when-and-for-whom
-subtitle: "A question about 10th marks, and the spirit of research"
+subtitle: "On curiosity, research, and the knowledge we call useless"
 number: 4
 author: Pavani Ayinampudi
 date: 2026-12-30
